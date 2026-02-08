@@ -1,0 +1,52 @@
+.tutorial-box {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 260px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+    z-index: 20;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.tutorial-box h3 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.tutorial-screen {
+    height: 90px;
+    background: #222;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 12px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.tutorial-controls {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 8px;
+}
+
+.viewer-count {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 8px;
+    color: #666;
+}
+
+.not-supported {
+    font-size: 11px;
+    color: #dc3545;
+    text-align: center;
+    margin-top: 8px;
+}

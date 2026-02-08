@@ -1,0 +1,29 @@
+.animated-background {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+}
+
+.bg-image {
+    width: 200%;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 2s ease-in-out, filter 2s ease-in-out;
+    will-change: transform;
+}
+
+.bg-image.active {
+    opacity: 1;
+}
+
+.bg-image:nth-child(1) {
+    z-index: 2;
+}
+
+.bg-image:nth-child(2) {
+    z-index: 1;
+}
